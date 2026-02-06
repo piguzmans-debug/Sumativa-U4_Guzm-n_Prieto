@@ -1,0 +1,157 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* HEADER */
+.header-simple {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #111;
+    color: white;
+    padding: 15px 30px;
+}
+
+.header-simple nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+/* BIOGRAFÍA */
+.bio-layout {
+    display: flex;
+    padding: 30px;
+    gap: 30px;
+}
+
+.bio-texto {
+    width: 60%;
+}
+
+.bio-texto img {
+    display: block;
+    margin: 20px 0;
+}
+
+.bio-imagen img {
+    width: 100%;
+}
+
+/* BOTONES BIO */
+.botones-footer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #111;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* DISCOGRAFÍA */
+.disco-layout {
+    padding: 30px;
+}
+
+.album {
+    display: flex;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.album img {
+    width: 150px;
+    height: 150px;
+}
+
+/* FOOTER GRANDE */
+.footer-grande {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+/* ===== INICIO ===== */
+
+.inicio {
+    padding: 30px;
+}
+
+/* BLOQUES */
+.bloque {
+    background: white;
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* IMAGEN PRINCIPAL */
+.imagen-principal {
+    text-align: center;
+}
+
+.imagen-principal img {
+    max-width: 100%;
+}
+
+/* LÍNEA DECORATIVA */
+.linea-corta {
+    width: 80px;
+    height: 4px;
+    background: black;
+    margin: 15px auto;
+}
+
+/* TEXTO */
+.texto p {
+    text-align: center;
+    margin: 10px 0;
+}
+
+/* TARJETAS */
+.tarjetas-inicio {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.tarjeta-inicio {
+    width: 48%;
+    text-align: center;
+}
+
+.tarjeta-inicio img {
+    max-width: 100%;
+}
+
+/* FOOTER BOTÓN */
+.footer-boton {
+    background: #ddd;
+    padding: 25px;
+    text-align: center;
+}
+/* ===== HERO CON FONDO ===== */
+.imagen-principal {
+    background-image: url("https://igormiranda.com.br/wp-content/uploads/2022/05/Queen-Hot-Space-1982-grupo.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.imagen-principal img {
+    background: white;
+    padding: 10px;
+}
+
